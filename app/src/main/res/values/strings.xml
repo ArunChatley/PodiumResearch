@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">PodiumResearch</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="basic_fragment">In this service we provide you the Best Products ever for is Equity and Commodity tips. In this service you can get Daily 4-5 Intraday calls tips and highly beneficial for normal traders who do not have much knowledge in the Indian stock market. We provide trading tips and levels of buying and selling with proper targets and stop loss so that Intraday traders can get maximum benefit out of intraday movement in stock market on daily basis.This also reduces the risk for traders as they book profits in the day itself on stock tips provided by us and they don not have to take overnight market risk and also the margin requirement is not huge so intraday traders with small amount of capital can also participate in flourishing stock markets and earn from our stock tips. Our Research Team does indepth analysis using technical analysis, fundamental factors and economic factors to give best return with low risk in our Intraday stock tips.</string>
+    <string name="hello_blank_fragment">hello</string>
+
+    <string name="premium_fragment">This service is designed for traders who want to get higher returns when compared with stock cash regular service. In this service we generate calls in scripts in which bigger movement is expected in intraday. We select the script based on thorough technical and fundamental analysis, so as to get maximum returns out of intraday movement. For analyzing in detail the product offering please go through service features.</string>
+    <string name="redemption_fragment">Redemptiom services is specially designed for the traders who knows only profit in the market. In this service we calculate the profit and loss of the clients and until and unless the client comes to the profit we provide the services. In this service there is no time period. the time ends when the profit ends. This service is not a small or high return calls, in this the company knows only hte profit.</string>
+    <string name="HNI_fragment">HNI package is specially designed for traders who do not have time and don not want to get involved in trading and wants to get high return in Equity or Commodity market. For such traders we provide Researcher who manage the portfolio of the clients. Our researcher are providing a substantial return of 7-8 % from intraday trades and 10-12%. The positional cash tips will be of attractive 1:2 Risk:Reward ratio with one Target and Stoploss.</string>
+    <string name="platinum_fragment">PLATINUM Package is designed for traders who aim for big return from Equity or Commodity with a minimum risk by keeping positions hold. It requires great expertise in research and knowledge of market to pick up the best equity cash stocks for a return of 6-7% with a holding period of 3-5 days. The hardcore research of our experts has proved it possible by giving consistent performance. The positional cash tips will be of attractive 1:2 Risk:Reward ratio with one Target and Stoploss.</string>
+    <string name="rohidium_fragment">In this service we take utmost care in deciding on levels of calls execution and profit booking, as traders with volume should get proper time to enter and exit the trades. Also the scripts in which calls are provided are voluminous and are a group scripts. While generating a rhodium call we first analyze broader market, then we analyze sector to which script belongs and its respective sector index, then we move down to analysis of technical patterns and after that the level for buying and selling is generated.
+        Please go through our service features to get in depth of value proposition of Rhodium package.</string>
+    <string name="HNI_services">
+        At Podium Research Services, Our professional team in consultation with our HNI research team approves the ultra
+        HNI individuals based on several criteria, where we value HNI association with us.
+        \n
+        \n
+        Platinum HNI Equity Assistant team in Podium Research Services is dealing with high net worth clients across India. These are clients who have trusted us for premium advices in Stock Cash, Stock Future, Stock Option , Commodities and have chosen us month over month based on highly professional and recommendations that they receive from our team. For this reason, the team only accepts a specific number of clients each month to ensure that each HNI client gets the full attention in a timely manner.
+      \n
+        As a privileged platinum client, you will be entitled to the following services from Podium Research Services
+        Ultra call before important global data bursts at the time of news and inventory.
+        \n
+        Live support from our HNIanalyst.
+        \n
+Dedicated senior Businessdevelopment executive and an assistant business development manager for all your trades.
+        \n
+The dedicated analyst andmanager will be directly in touch with you for all your trades.
+        \n
+Special HNI team will be providing recommendation with bigger targets to ensure maximum returns.
+        \n
+        A fully customized plan is prepared for all HNI clients.
+        \n
+        Please do not hesitate to ask our analyst about details pertaining to any or all of the services mentioned above if you are an HNI individual or institution.
+       \n
+        With a platinum relationship with Podium Research Services, you will be entering the highest level of service standards for your trades.
+    </string>
+    <string name="Kyc_text">Risk profiling is a process for estimating financial risk-taking capacity and understanding the (psychological) risk tolerance level of an individual.
+        \n
+        \n
+        \n
+
+
+We have compiled some questions that will help us to evaluate both the parameters. After submitting the answers, you will get the report via email. The questionnaire takes about 10-15 minutes for completion.</string>
+    <string-array name="profile_list">
+        <item>Select Profile</item>
+        <item>Trader</item>
+        <item>Investor</item>
+        <item>Employed</item>
+        <item>Sub-Broker</item>
+        <item>HNI</item>
+        <item>Research/Analyst</item>
+        <item>Fund Manager</item>
+        <item>Student</item>
+        <item>Other</item>
+    </string-array>
+</resources>

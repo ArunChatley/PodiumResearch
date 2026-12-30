@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    android:background="@color/colorPrimary"
+    >
+
+    <!-- TODO: Update blank fragment layout -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+        <Button
+            android:id="@+id/btn_download"
+            android:layout_width="150dp"
+            android:layout_height="40dp"
+            android:text="Download Form"
+            android:layout_gravity="center"
+            android:layout_margin="30dp"
+            android:background="@color/md_teal_400"
+            android:textColor="@color/md_white_1000"
+            android:textSize="15dp"
+            />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/Kyc_text"
+            android:textColor="@color/md_white_1000"
+            android:textSize="16dp"
+            android:layout_margin="10dp"
+            />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Apply Here"
+            android:textColor="@color/md_white_1000"
+            android:textSize="18dp"
+            android:layout_margin="20dp"
+            android:textAlignment="center"
+            />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Upload KYC"
+            android:textColor="@color/md_white_1000"
+            android:textSize="18dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginLeft="10dp"
+            />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginLeft="10dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn_chooseFile"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight=".5"
+                android:background="@drawable/round_white"
+                android:text="Choose file"
+                android:textColor="#000"/>
+
+            <TextView
+                android:id="@+id/txt_file_name"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_marginLeft="5dp"
+                android:layout_weight="1"
+                android:text="No file choosen"
+                android:textSize="16dp" />
+
+        </LinearLayout>
+        <Button
+            android:id="@+id/btn_submit"
+            android:layout_width="200dp"
+            android:layout_height="50dp"
+            android:text="Submit"
+            android:layout_weight="1"
+            android:background="@drawable/round_corner"
+            android:layout_margin="30dp"
+            android:layout_gravity="center"
+            android:textColor="@color/md_white_1000"/>
+    </LinearLayout>
+
+</LinearLayout>

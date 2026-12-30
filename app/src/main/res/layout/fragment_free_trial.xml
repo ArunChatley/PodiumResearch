@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".first_page_activity.free_trial.Free_trialFragment">
+
+    <!-- TODO: Update blank fragment layout -->
+
+      <ScrollView
+          android:layout_width="match_parent"
+          android:layout_height="match_parent">
+          <LinearLayout
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:orientation="vertical"
+              android:layout_marginTop="10dp"
+              android:layout_marginLeft="20dp"
+              android:layout_marginRight="20dp">
+              <!--app:civ_border_color="#FF000000"-->
+              <EditText
+                  android:id="@+id/first_name"
+                  android:layout_width="match_parent"
+                  android:layout_height="wrap_content"
+                  android:layout_marginLeft="8dp"
+                  android:layout_marginTop="10dp"
+                  android:layout_marginRight="8dp"
+                  android:maxLines="1"
+                  android:maxLength="25"
+                  android:hint="First Name"
+                  android:background="@null"
+                  android:textColorHint="@color/md_grey_600" />
+              <View
+                  android:layout_width="match_parent"
+                  android:layout_height="1dp"
+                  android:layout_marginLeft="8dp"
+                  android:layout_marginRight="8dp"
+                  android:layout_marginTop="4dp"
+                  android:background="@color/md_grey_600" />
+              <EditText
+                  android:id="@+id/last_name"
+                  android:layout_width="match_parent"
+                  android:layout_height="wrap_content"
+                  android:layout_marginLeft="8dp"
+                  android:layout_marginTop="20dp"
+                  android:layout_marginRight="8dp"
+                  android:maxLines="1"
+                  android:maxLength="25"
+                  android:hint="Last Name"
+                  android:background="@null"
+                  android:textColorHint="@color/md_grey_600"
+                  />
+                <View
+                  android:layout_width="match_parent"
+                  android:layout_height="1dp"
+                  android:layout_marginLeft="8dp"
+                  android:layout_marginRight="8dp"
+                  android:layout_marginTop="4dp"
+                  android:background="@color/md_grey_600" />
+              <EditText
+                  android:id="@+id/mobile"
+                  android:layout_width="match_parent"
+                  android:layout_height="wrap_content"
+                  android:layout_marginLeft="8dp"
+                  android:layout_marginTop="20dp"
+                  android:layout_marginRight="8dp"
+                  android:maxLines="1"
+                  android:maxLength="10"
+                  android:hint="Mobile"
+                  android:background="@null"
+                  android:inputType="phone"
+                  android:textColorHint="@color/md_grey_600" />
+              <View
+                  android:layout_width="match_parent"
+                  android:layout_height="1dp"
+                  android:layout_marginLeft="8dp"
+                  android:layout_marginRight="8dp"
+                  android:layout_marginTop="4dp"
+                  android:background="@color/md_grey_600" />
+
+
+              <EditText
+                  android:id="@+id/email"
+                  android:layout_width="match_parent"
+                  android:layout_height="wrap_content"
+                  android:layout_marginLeft="8dp"
+                  android:layout_marginTop="20dp"
+                  android:layout_marginRight="8dp"
+                  android:maxLines="1"
+                  android:maxLength="30"
+                  android:hint="Email Id"
+                  android:background="@null"
+                  android:textColorHint="@color/md_grey_600" />
+
+
+              <View
+                  android:layout_width="match_parent"
+                  android:layout_height="1dp"
+                  android:layout_marginLeft="8dp"
+                  android:layout_marginRight="8dp"
+                  android:layout_marginTop="4dp"
+                  android:background="@color/md_grey_600" />
+              <EditText
+                  android:id="@+id/password"
+                  android:layout_width="match_parent"
+                  android:layout_height="wrap_content"
+                  android:layout_marginLeft="8dp"
+                  android:layout_marginTop="20dp"
+                  android:layout_marginRight="8dp"
+                  android:background="@null"
+                  android:hint="Password"
+                  android:maxLines="1"
+                  android:inputType="textPassword"
+                  android:maxLength="25"
+                  android:textColorHint="@color/md_grey_600"/>
+
+              <View
+                  android:layout_width="match_parent"
+                  android:layout_height="1dp"
+                  android:layout_marginLeft="8dp"
+                  android:layout_marginRight="8dp"
+                  android:layout_marginTop="4dp"
+                  android:background="@color/md_grey_600" />
+
+                  <Spinner
+                      android:id="@+id/profile_spinner"
+                      android:layout_width="match_parent"
+                      android:layout_height="wrap_content"
+                      android:layout_marginLeft="8dp"
+                      android:layout_marginTop="20dp"
+                      android:layout_marginRight="8dp" />
+              <View
+                  android:layout_width="match_parent"
+                  android:layout_height="1dp"
+                  android:layout_marginLeft="8dp"
+                  android:layout_marginRight="8dp"
+                  android:layout_marginTop="4dp"
+                  android:background="@color/md_grey_600" />
+
+
+
+              <!--<EditText-->
+                  <!--android:id="@+id/profile"-->
+                  <!--android:layout_width="match_parent"-->
+                  <!--android:layout_height="wrap_content"-->
+                  <!--android:layout_marginLeft="8dp"-->
+                  <!--android:layout_marginTop="20dp"-->
+                  <!--android:layout_marginRight="8dp"-->
+                  <!--android:background="@null"-->
+                  <!--android:hint="Select profile"-->
+                  <!--android:maxLines="1"-->
+                  <!--android:maxLength="25"-->
+                  <!--android:textColorHint="@color/md_grey_600"/>-->
+
+              <!--<View-->
+                  <!--android:layout_width="match_parent"-->
+                  <!--android:layout_height="1dp"-->
+                  <!--android:layout_marginLeft="8dp"-->
+                  <!--android:layout_marginRight="8dp"-->
+                  <!--android:layout_marginTop="4dp"-->
+                  <!--android:background="@color/md_grey_600" />-->
+              <EditText
+                  android:id="@+id/requirment"
+                  android:layout_width="match_parent"
+                  android:layout_height="wrap_content"
+                  android:layout_marginLeft="8dp"
+                  android:layout_marginTop="20dp"
+                  android:layout_marginRight="8dp"
+                  android:background="@null"
+                  android:hint="Requirements"
+                  android:maxLines="1"
+                  android:maxLength="25"
+                  android:textColorHint="@color/md_grey_600"/>
+
+              <View
+                  android:layout_width="match_parent"
+                  android:layout_height="1dp"
+                  android:layout_marginLeft="8dp"
+                  android:layout_marginRight="8dp"
+                  android:layout_marginTop="4dp"
+                  android:background="@color/md_grey_600" />
+              <CheckBox
+                  android:id="@+id/cb_terms"
+                  android:layout_width="match_parent"
+                  android:layout_height="30dp"
+                  android:textSize="15dp"
+                  android:text="I agree to all Terms and Conditions"
+                  android:buttonTint="@color/colorPrimaryDark"
+                  android:layout_marginTop="10dp"/>
+
+
+
+              <TextView
+                  android:layout_width="match_parent"
+                  android:layout_height="wrap_content"
+                  android:text="Services Interested In:"
+                  android:textSize="15dp"
+                  android:textColor="#000"/>
+
+              <LinearLayout
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:layout_marginLeft="30dp"
+              android:layout_marginRight="30dp"
+              android:layout_marginTop="5dp"
+              android:orientation="horizontal">
+              <CheckBox
+                  android:id="@+id/cb_stock_cash"
+                  android:layout_width="0dp"
+                  android:layout_height="45dp"
+                  android:text="Stock Cash"
+                  android:layout_weight="1"
+                  android:buttonTint="@color/colorPrimaryDark"/>
+
+              <CheckBox
+                  android:id="@+id/cb_energy_crude"
+                  android:layout_width="0dp"
+                  android:layout_height="45dp"
+                  android:layout_weight="1"
+                  android:text="Energy-Crude and NG"
+                  android:buttonTint="@color/colorPrimaryDark"/>
+          </LinearLayout>
+              <LinearLayout
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:layout_marginLeft="30dp"
+              android:layout_marginRight="30dp"
+              android:layout_marginTop="5dp"
+              android:orientation="horizontal">
+              <CheckBox
+                  android:id="@+id/cb_fo"
+                  android:layout_width="0dp"
+                  android:layout_height="wrap_content"
+                  android:text="F and O"
+                  android:layout_weight="1"
+                  android:buttonTint="@color/colorPrimaryDark"/>
+
+              <CheckBox
+                  android:id="@+id/cb_basemetals"
+                  android:layout_width="0dp"
+                  android:layout_height="wrap_content"
+                  android:layout_weight="1"
+                  android:text="Base Metals"
+                  android:buttonTint="@color/colorPrimaryDark"/>
+          </LinearLayout>
+              <LinearLayout
+                  android:layout_width="match_parent"
+                  android:layout_height="wrap_content"
+                  android:layout_marginLeft="30dp"
+                  android:layout_marginRight="30dp"
+                  android:layout_marginTop="5dp"
+                  android:orientation="horizontal">
+                  <CheckBox
+                      android:id="@+id/cb_nifty"
+                      android:layout_width="0dp"
+                      android:layout_height="wrap_content"
+                      android:text="Nifty Futures"
+                      android:layout_weight="1"
+                      android:buttonTint="@color/colorPrimaryDark"/>
+
+                  <CheckBox
+                      android:id="@+id/cb_ncdex_agri"
+                      android:layout_width="0dp"
+                      android:layout_height="wrap_content"
+                      android:layout_weight="1"
+                      android:text="NCDEX Agri"
+                      android:buttonTint="@color/colorPrimaryDark"/>
+              </LinearLayout>
+              <LinearLayout
+                  android:layout_width="match_parent"
+                  android:layout_height="wrap_content"
+                  android:layout_marginLeft="30dp"
+                  android:layout_marginRight="30dp"
+                  android:layout_marginTop="5dp"
+                  android:orientation="horizontal">
+                  <CheckBox
+                      android:id="@+id/cb_mcx_bullion"
+                      android:layout_width="0dp"
+                      android:layout_height="wrap_content"
+                      android:text="MCX-Bullion"
+                      android:layout_weight="1"
+                      android:buttonTint="@color/colorPrimaryDark"/>
+
+              </LinearLayout>
+              <Button
+                  android:id="@+id/btn_submit"
+                  android:layout_width="match_parent"
+                  android:layout_height="50dp"
+                  android:background="@drawable/round_corner"
+                  android:text="Submit"
+                  android:textSize="15dp"
+                  android:textColor="@color/md_white_1000"
+                  android:layout_marginBottom="30dp"/>
+
+          </LinearLayout>
+      </ScrollView>
+
+
+</FrameLayout>

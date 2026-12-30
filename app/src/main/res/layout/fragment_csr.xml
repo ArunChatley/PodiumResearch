@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".about_us.aboutus_fragments.CSRFragment">
+
+    <!-- TODO: Update blank fragment layout -->
+    <TextView
+        android:layout_margin="5dp"
+        android:textSize="18dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:textColor="@color/md_black_1000"
+        android:text="We are social animals who live in society, community, region, state and finally in a country. We believe that each and every citizen has some responsibilities towards society, community and people around them. Podium Research Services understands this fact and carry out a lot of activities which counts as Corporate Social Responsibilities.
+     \n We aim at generating more and more employment so that deserving candidates get a chance to work with a good company and it also in turn brings down the unemployment rate
+Our aim is exponential growth so that we contribute as much as possible to the GDP of the country.
+All our employees and clients are encouraged to keep the surrounding clean, green and pollution free
+We take special interest in supporting hospitals, old age homes, orphanages and NGO’s.
+An accident and illness free working environment and atmosphere is provided to the employees. We give them an environment which helps them balance their work and social life.
+Employees are frequently encouraged to participate in activities like blood donation, marathon, candle lighting etc. for social and noble causes.
+We encourage less paperwork and our aim is to make Podium Research Services an organization where paper work is reduced to zero level." />
+
+</FrameLayout>

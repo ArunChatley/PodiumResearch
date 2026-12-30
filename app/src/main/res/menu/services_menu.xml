@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item android:title="Services">
+
+            <menu>
+                <item
+                    android:id="@+id/nav_premium"
+                    android:icon="@drawable/premium_service"
+                    android:title="Premium Service" />
+
+                <item
+                    android:id="@+id/nav_rohidium"
+                    android:icon="@drawable/rohdium_service"
+                    android:title="Rohidium Service" />
+
+                <item
+                    android:id="@+id/nav_platinum"
+                    android:icon="@drawable/platinum"
+                    android:title="Platinum Service" />
+
+                <item
+                    android:id="@+id/nav_HNI"
+                    android:icon="@drawable/hni_package"
+                    android:title="HNI Service" />
+
+
+                <item
+                    android:id="@+id/nav_redemption"
+                    android:icon="@drawable/redemptiom"
+                    android:title="Redemptiom Service" />
+
+
+                <item
+                    android:id="@+id/nav_basic"
+                    android:icon="@drawable/basic"
+                    android:title="Basic" />
+            </menu>
+        </item>
+    </group>
+
+    <!--<group android:checkableBehavior="single">-->
+        <!--<item android:title="Services">-->
+            <!--<menu>-->
+                <!--<item-->
+                    <!--android:id="@+id/nav_rohidi"-->
+                    <!--android:title="Rohdium Service" />-->
+
+                <!--<item-->
+                    <!--android:id="@+id/nav_patient_History"-->
+                    <!--android:title="Patient History" />-->
+
+            <!--</menu>-->
+        <!--</item>-->
+    <!--</group>-->
+
+    <!--<group android:checkableBehavior="single">-->
+        <!--<item android:title="Communicate">-->`
+            <!--<menu>-->
+                <!--<item-->
+                    <!--android:id="@+id/nav_share"-->
+                    <!--android:title="Share" />-->
+            <!--</menu>-->
+        <!--</item>-->
+    <!--</group>-->
+
+    <!--<group android:checkableBehavior="single">-->
+        <!--<item android:title="Log Out">-->
+            <!--<menu>-->
+                <!--<item-->
+                    <!--android:id="@+id/nav_Logout"-->
+                    <!--android:title="Log Out" />-->
+            <!--</menu>-->
+        <!--</item>-->
+    <!--</group>-->
+
+</menu>

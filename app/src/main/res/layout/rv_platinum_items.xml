@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <android.support.v7.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="10dp"
+        app:cardCornerRadius="5dp">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:background="@color/colorPrimary">
+            <TextView
+                android:id="@+id/txt_header"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Stock Cash"
+                android:textSize="18dp"
+                android:textColor="@color/md_white_1000"
+                android:textAlignment="center"
+                android:layout_margin="10dp"/>
+            <TextView
+                android:id="@+id/txt_details"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="We provide Basic Option  which help you earn consistent profits. Calls are given on through well tested SMS system."
+                android:textSize="15dp"
+                android:textColor="@color/md_white_1000"
+                android:layout_margin="10dp"
+                android:layout_gravity="center"/>
+            <TextView
+                android:id="@+id/txt_risktype"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Ideal for :Intraday Traders Risk Type : Medium Risk"
+                android:textSize="15dp"
+                android:textColor="@color/md_white_1000"
+                android:layout_margin="10dp"
+                android:layout_gravity="center"/>
+            <TabHost android:id="@+id/tabhost_premium"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                >
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+                    <TabWidget
+                        android:id="@android:id/tabs"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content" />
+
+                    <FrameLayout
+                        android:id="@android:id/tabcontent"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <LinearLayout
+                            android:id="@+id/tab_pricing_premium"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="vertical">
+
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="1dp"
+                                android:background="@color/md_grey_50">
+
+                            </View>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="40dp"
+                                android:layout_margin="20dp"
+                                android:orientation="horizontal"
+                                android:weightSum="3"
+                                android:layout_gravity="center"
+                                >
+
+                                <TextView
+
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:text="Monthly :"
+                                    android:textSize="18dp"
+                                    android:textColor="@color/md_white_1000"/>
+
+                                <TextView
+                                    android:id="@+id/txt_monthly"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:text="6500"
+                                    android:textSize="18dp"
+                                    android:textAlignment="center"/>
+
+                                <Button
+                                    android:layout_width="0dp"
+                                    android:layout_height="50dp"
+                                    android:layout_weight="1"
+                                    android:text="Pay Now"
+                                    android:textSize="14dp"/>
+
+                            </LinearLayout>
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="1dp"
+                                android:background="@color/md_grey_50">
+
+                            </View>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="40dp"
+                                android:layout_margin="20dp"
+                                android:orientation="horizontal"
+                                android:weightSum="3"
+                                android:layout_gravity="center"
+                                >
+
+                                <TextView
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:text="Quaterly :"
+                                    android:textSize="18dp"/>
+
+                                <TextView
+                                    android:id="@+id/txt_quaterly"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:text="6500"
+                                    android:textSize="18dp"
+                                    android:textAlignment="center"/>
+
+                                <Button
+                                    android:layout_width="0dp"
+                                    android:layout_height="50dp"
+                                    android:layout_weight="1"
+                                    android:text="Pay Now"
+                                    android:textSize="14dp"/>
+
+                            </LinearLayout>
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="1dp"
+                                android:background="@color/md_grey_50">
+
+                            </View>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="40dp"
+                                android:layout_margin="20dp"
+                                android:orientation="horizontal"
+                                android:weightSum="3"
+                                android:layout_gravity="center"
+                                >
+
+                                <TextView
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textSize="18dp"
+                                    android:text="Half Yearly :" />
+
+                                <TextView
+                                    android:id="@+id/txt_half_yearly"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:text="6500"
+                                    android:textSize="18dp"
+                                    android:textAlignment="center"/>
+
+                                <Button
+                                    android:layout_width="0dp"
+                                    android:layout_height="50dp"
+                                    android:layout_weight="1"
+                                    android:text="Pay Now"
+                                    android:textSize="13dp"/>
+
+                            </LinearLayout>
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="1dp"
+                                android:background="@color/md_grey_50">
+
+                            </View>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="40dp"
+                                android:layout_margin="20dp"
+                                android:orientation="horizontal"
+                                android:weightSum="3"
+                                android:layout_gravity="center"
+                                >
+
+                                <TextView
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:text="Yearly :"
+                                    android:textSize="18dp"/>
+
+                                <TextView
+                                    android:id="@+id/txt_yearly"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:text="6500"
+                                    android:textSize="18dp"
+                                    android:textAlignment="center"/>
+
+                                <Button
+                                    android:layout_width="0dp"
+                                    android:layout_height="50dp"
+                                    android:layout_weight="1"
+                                    android:text="Pay Now"
+                                    android:textSize="14dp"/>
+
+                            </LinearLayout>
+
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/tab_medium"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@color/colorPrimary"
+                            android:orientation="vertical">
+                            <TextView
+                                android:id="@+id/txt_call"
+                                android:textSize="18dp"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_marginTop="30dp"
+                                android:layout_marginLeft="20dp"
+                                android:layout_marginRight="20dp"
+                                android:textColor="@color/md_white_1000"
+
+                                android:text="Calls will be given only on SMS \nIndia: All GSM  CDMA networks covered. \nGlobe: Around 650 worldwide networks covered."/>
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="200dp"
+                                android:background="@color/colorPrimary">
+
+                            </View>
+
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/tab_sample"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@color/colorPrimary"
+                            android:orientation="vertical">
+                            <TextView
+                                android:id="@+id/txt_nifty"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="30dp"
+                                android:layout_marginLeft="20dp"
+                                android:layout_marginRight="20dp"
+                                android:textColor="@color/md_white_1000"
+                                android:textSize="18dp"
+                                android:text="CALL- BUY NIFTY 7800 CE  ABOVE 80 TGT 100,
+                                120, 140  SL 65"/>
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="200dp"
+                                android:background="@color/colorPrimary">
+                            </View>
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/tab_features"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@color/colorPrimary"
+                            android:orientation="vertical">
+                            <TextView
+                                android:id="@+id/txt_feature"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="30dp"
+                                android:layout_marginLeft="20dp"
+                                android:layout_marginRight="20dp"
+                                android:textColor="@color/md_white_1000"
+                                android:textSize="18dp"
+                                android:text="Proper targets and stop loss will be given in each call.\nSupport : 24*7\nAccuracy : 80-85%\nDaily : 2-3 calls\nFollow Ups : Yes\nMinimum Investment :Rs.60000"/>
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="200dp"
+                                android:background="@color/colorPrimary">
+                            </View>
+                        </LinearLayout>
+
+                    </FrameLayout>
+                </LinearLayout>
+            </TabHost>
+        </LinearLayout>
+    </android.support.v7.widget.CardView>
+</LinearLayout>

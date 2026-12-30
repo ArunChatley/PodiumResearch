@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".about_us.aboutus_fragments.AboutFragment">
+
+    <!-- TODO: Update blank fragment layout -->
+    <TextView
+        android:layout_margin="5dp"
+        android:textSize="18dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:textColor="@color/md_black_1000"
+        android:text="Podium Research Services is a team of expert analyst with vast experience in capital market research. We provide recommendations for stocks, future and option (FO) traded in NSE and BSE, commodities including bullion, agri and metals traded in MCX and NCDEX.We also provide daily and weekly reports having overview of the stock and commodity market which helps the investors to understand the trends of the market and helps in taking wise decisions." />
+
+</FrameLayout>

@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".my_profile.MyProfileActivity">
+<ScrollView
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+ <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp">
+
+     <EditText
+         android:id="@+id/ed_career_fname"
+         android:layout_width="match_parent"
+         android:layout_height="40dp"
+         android:layout_marginLeft="8dp"
+         android:layout_marginTop="20dp"
+         android:layout_marginRight="8dp"
+         android:background="@null"
+         android:hint="Full Name"
+         android:maxLength="25"
+         android:maxLines="1"
+         android:textColorHint="@color/md_grey_600" />
+
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginLeft="8dp"
+            android:layout_marginRight="8dp"
+            android:layout_marginTop="4dp"
+            android:background="@color/md_grey_600" />
+
+        <EditText
+            android:id="@+id/ed_career_email"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginLeft="8dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="8dp"
+            android:maxLines="1"
+            android:maxLength="30"
+            android:hint="Email Id"
+            android:background="@null"
+            android:textColorHint="@color/md_grey_600" />
+
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginLeft="8dp"
+            android:layout_marginRight="8dp"
+            android:layout_marginTop="4dp"
+            android:background="@color/md_grey_600" />
+
+     <EditText
+         android:id="@+id/ed_career_phone"
+         android:layout_width="match_parent"
+         android:layout_height="40dp"
+         android:layout_marginLeft="8dp"
+         android:layout_marginTop="20dp"
+         android:layout_marginRight="8dp"
+         android:background="@null"
+         android:hint="Number"
+         android:inputType="phone"
+         android:maxLength="10"
+         android:maxLines="1"
+         android:textColorHint="@color/md_grey_600" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginLeft="8dp"
+            android:layout_marginRight="8dp"
+            android:layout_marginTop="4dp"
+            android:background="@color/md_grey_600" />
+
+     <EditText
+         android:id="@+id/ed_career_address"
+         android:layout_width="match_parent"
+         android:layout_height="40dp"
+         android:layout_marginLeft="8dp"
+         android:layout_marginTop="20dp"
+         android:layout_marginRight="8dp"
+         android:background="@null"
+         android:hint="Address"
+         android:maxLength="25"
+         android:maxLines="1"
+         android:textColorHint="@color/md_grey_600" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginLeft="8dp"
+            android:layout_marginRight="8dp"
+            android:layout_marginTop="4dp"
+            android:background="@color/md_grey_600" />
+        <EditText
+            android:id="@+id/ed_career_qualification"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginLeft="8dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="8dp"
+            android:background="@null"
+            android:hint=" Qualification "
+
+            android:maxLines="1"
+            android:maxLength="10"
+            android:textColorHint="@color/md_grey_600"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginLeft="8dp"
+            android:layout_marginRight="8dp"
+            android:layout_marginTop="4dp"
+            android:background="@color/md_grey_600" />
+        <EditText
+            android:id="@+id/ed_career_exp"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginLeft="8dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="8dp"
+            android:background="@null"
+            android:hint="Experince"
+            android:inputType="phone"
+            android:maxLines="1"
+            android:maxLength="10"
+            android:textColorHint="@color/md_grey_600"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginLeft="8dp"
+            android:layout_marginRight="8dp"
+            android:layout_marginTop="4dp"
+            android:background="@color/md_grey_600" />
+        <EditText
+            android:id="@+id/ed_career_year"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginLeft="8dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginRight="8dp"
+        android:background="@null"
+        android:hint="Year"
+        android:inputType="phone"
+        android:maxLines="1"
+        android:maxLength="10"
+        android:textColorHint="@color/md_grey_600"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginLeft="8dp"
+            android:layout_marginRight="8dp"
+            android:layout_marginTop="4dp"
+            android:background="@color/md_grey_600" />
+        <EditText
+            android:id="@+id/ed_caeer_msg"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginLeft="8dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="8dp"
+            android:background="@null"
+            android:hint="Message"
+            android:maxLines="1"
+            android:maxLength="30"
+            android:textColorHint="@color/md_grey_600"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginLeft="8dp"
+            android:layout_marginRight="8dp"
+            android:layout_marginTop="4dp"
+            android:background="@color/md_grey_600" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+            <TextView
+                android:id="@+id/upload_cv"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:text="Upload CV"
+                android:textColor="@color/md_blue_grey_600"
+                android:textSize="15dp"
+                android:layout_margin="10dp"
+               android:layout_weight="1"/>
+            <TextView
+                android:id="@+id/cv_path"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+
+                android:textColor="@color/md_blue_grey_600"
+                android:textSize="15dp"
+                android:layout_margin="10dp"
+                android:layout_weight="1"/>
+
+
+        </LinearLayout>
+     <LinearLayout
+         android:layout_width="match_parent"
+         android:layout_height="60dp"
+         android:orientation="horizontal"
+         android:layout_margin="30dp">
+         <Button
+             android:id="@+id/btn_career_submit"
+             android:layout_width="0dp"
+             android:layout_height="50dp"
+             android:text="Submit"
+             android:layout_weight="1"
+             android:background="@color/md_teal_400"/>
+         <Button
+             android:id="@+id/btn_career_reset"
+             android:layout_width="0dp"
+             android:layout_height="50dp"
+             android:text="Reset"
+             android:layout_weight="1"
+             android:background="@color/md_amber_A700"
+             android:layout_marginLeft="10dp"/>
+
+     </LinearLayout>
+    </LinearLayout>
+</ScrollView>
+
+</LinearLayout>

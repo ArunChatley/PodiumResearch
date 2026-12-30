@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".about_us.aboutus_fragments.ProfileFragment">
+
+    <!-- TODO: Update blank fragment layout -->
+    <TextView
+        android:layout_margin="5dp"
+        android:textSize="18dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:textColor="@color/md_black_1000"
+        android:text="Podium Research Services(Investment Advisor) is a one of the leading pioneering financial research advisory company.\n We are providing different services in a different manner like Equity, Commodity, Comex and Forex market. The company is providing most accuracy for recommendation and Technical Research assistance investors in the form of NSE
+ Podium Research Servicesis a privately held financial advisory company. We are India’s leading financial advisory
+ firm and registered with SEBI-INA300011706 (Securities and Exchange Board of India).
+ \n
+Services We Offer-
+\n
+Stock Cash
+\n
+Stock Future
+\n
+Stock Option
+\n
+Nifty Option
+\n
+Nifty Future
+\n
+Commodities
+\n
+Agri Commodities" />
+
+</FrameLayout>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+    <group android:checkableBehavior="single">
+        <item android:title="">
+            <menu>
+                <item
+                    android:id="@+id/nav_basic"
+                    android:icon="@drawable/basic"
+                    android:title="Basic" />
+                <item
+                    android:id="@+id/nav_premium_pricing"
+                    android:icon="@drawable/premium_service"
+                    android:title="Premium" />
+                <item
+                    android:id="@+id/nav_rhodium_pricing"
+                    android:icon="@drawable/rohdium_service"
+                    android:title="Rhodium" />
+                <item
+                    android:id="@+id/nav_platinum_pricing"
+                    android:icon="@drawable/platinum"
+                    android:title="Platinum" />
+                <item
+                    android:id="@+id/nav_moc_pricing"
+                    android:icon="@drawable/percent"
+                    android:title="Moc premium" />
+                <item
+                    android:id="@+id/nav_hin_pricing"
+                    android:icon="@drawable/hni_package"
+                    android:title="HNI" />
+            </menu>
+        </item>
+    </group>
+</menu>
